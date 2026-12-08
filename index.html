@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kyeongryeol Go</title>
-<meta name="description" content="Kyeongryeol (Andre) Go — Machine Learning Engineer at Superb AI working on vision foundation models, data-centric AI, and uncertainty quantification.">
+<meta name="description" content="Kyeongryeol (Andre) Go — Perception Lead at Superb AI working on open-world perception, data-centric AI, and uncertainty quantification.">
 <meta property="og:title" content="Kyeongryeol Go">
-<meta property="og:description" content="Machine Learning Engineer · Vision foundation models, data-centric AI, uncertainty quantification.">
+<meta property="og:description" content="Perception Lead at Superb AI · Open-world perception, data-centric AI, uncertainty quantification.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://gokyeongryeol.github.io/">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%231f4e8c'/><text x='16' y='22' font-family='Georgia,serif' font-size='16' font-weight='700' fill='white' text-anchor='middle'>KG</text></svg>">
@@ -55,8 +55,6 @@ nav.links a:hover{color:var(--text);text-decoration:none}
 .photo{width:200px;height:200px;border-radius:50%;object-fit:cover;border:1px solid var(--line);margin-top:6px}
 .hero h1{font-family:"Source Serif 4",Georgia,serif;font-size:36px;line-height:1.15;margin:0;letter-spacing:-.01em}
 .hero h1 .nick{color:var(--muted);font-weight:600}
-.hero .role{font-size:16.5px;color:var(--muted);margin:0}
-.hero .role a{font-weight:500}
 .hero p.bio{margin:12px 0 0;max-width:68ch}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
 .chip{background:var(--accent-soft);color:var(--accent);font-size:12.5px;font-weight:500;padding:4px 10px;border-radius:999px}
@@ -145,18 +143,18 @@ footer{border-top:1px solid var(--line);padding:24px 0 40px;color:var(--faint);f
   <div class="hero" id="hero">
     <div class="hero-text">
     <h1>Kyeongryeol Go <span class="nick">(Andre)</span></h1>
-    <p class="role">Machine Learning Engineer at <a href="https://superb-ai.com">Superb AI</a> · Seoul, South Korea</p>
     <p class="bio">
-      I lead the vision foundation model task force at Superb AI, where I develop <b>ZERO</b>, an industry-ready
-      model for open-set visual grounding, and the data engines around it. I received both my B.S. and M.S. from KAIST.
+      I lead perception at <a href="https://superb-ai.com">Superb AI</a> in Seoul, South Korea, where I develop
+      <b>ZERO</b>, an industry-ready vision foundation model, and the data engines around it. My recent research
+      takes perception toward action: <i>agentic AI</i> that adapts foundation models to each deployment, and <i>embodied AI</i> that navigates 3D environments to find objects. Underneath both is a
+      long-standing interest in decision-making under uncertainty.
     </p>
     <p class="bio">
       I care about research that holds up in the real world, and I like carrying a hard problem all the way from
-      an idea to a model that customers deploy. I enjoy working in collaborative teams, and I believe we grow
-      together through persistence: sharing what we learn and staying with a problem until it is truly solved.
+      an idea to a model that customers deploy.
     </p>
     <div class="chips">
-      <span class="chip">Vision Foundation Models</span>
+      <span class="chip">Open-world Perception</span>
       <span class="chip">Data-centric AI</span>
       <span class="chip">Uncertainty Quantification</span>
     </div>
@@ -197,17 +195,17 @@ footer{border-top:1px solid var(--line);padding:24px 0 40px;color:var(--faint);f
   <section id="experience">
     <h2>Experience</h2>
     <div class="entry">
-      <div class="what">Machine Learning Engineer · <span class="org">Superb AI</span> <span class="aside">(YC W19)</span></div>
+      <div class="what">Perception Lead · <span class="org">Superb AI</span> <span class="aside">(YC W19)</span></div>
       <div class="when">Oct 2022 – Present</div>
       <ul>
-        <li>Lead the vision foundation model task force across R&amp;D, productization, and technical sales</li>
-        <li>Develop ZERO, an industry-ready vision foundation model tailored for open-set visual grounding</li>
-        <li>Build a self-evolving agent for ZERO that autonomously discovers optimal adaptation settings</li>
-        <li>Integrate a training-free, negative-prompt-aware logit adjustment method into ZERO for user interaction</li>
-        <li>Engineer a scalable multi-node auto-labeling pipeline for large-scale foundation model training</li>
-        <li>Develop a data-centric edge-case synthetic image generation pipeline using an instruction-tuned LLM</li>
-        <li>Establish a hard-data mining framework transferable across diverse training configurations</li>
-        <li>Architect a modular suite of fine-tuning assistants for object detection, OCR, and image generation</li>
+        <li>Lead perception across R&amp;D, productization, and technical sales</li>
+        <li>Develop ZERO, an industry-ready vision foundation model for visual grounding with text and visual prompts</li>
+        <li>Build a self-evolving agent that finds deployment-specific adaptation settings for ZERO</li>
+        <li>Integrate training-free logit adjustment into ZERO for false-positive suppression via negative prompts</li>
+        <li>Engineer a multi-node auto-labeling pipeline for large-scale foundation model training</li>
+        <li>Develop an edge-case image synthesis pipeline guided by a preference-tuned LLM</li>
+        <li>Establish a hard-example mining framework whose selections transfer across training configurations</li>
+        <li>Architect modular fine-tuning assistants for object detection, OCR, and image generation</li>
       </ul>
     </div>
     <div class="entry">
@@ -216,13 +214,13 @@ footer{border-top:1px solid var(--line);padding:24px 0 40px;color:var(--faint);f
       <ul>
         <li>Developed an offline RL agent for real-world lettuce cultivation that outperformed expert policies</li>
         <li>Developed an online RL agent for building design that maximizes rental profit under legal constraints</li>
-        <li>Standardized the common code base to streamline experiments and boost team productivity</li>
+        <li>Standardized the team's RL code base so experiments could be shared and reproduced</li>
       </ul>
     </div>
     <div class="entry">
       <div class="what">Data Analyst Intern · <span class="org">SK Hynix</span></div>
       <div class="when">Jun 2019 – Aug 2019</div>
-      <div class="detail">Feature engineering to improve an anomaly detector in semiconductor manufacturing</div>
+      <div class="detail">Engineered features to improve an anomaly detector for semiconductor manufacturing</div>
     </div>
     <div class="entry">
       <div class="what">Research Intern · <span class="org">KAIST AAI Lab</span></div>
@@ -362,7 +360,7 @@ footer{border-top:1px solid var(--line);padding:24px 0 40px;color:var(--faint);f
 </main>
 
 <footer>
-  <div class="wrap">© 2026 Kyeongryeol Go · Last updated October 2026</div>
+  <div class="wrap">© 2026 Kyeongryeol Go · Last updated December 2026</div>
 </footer>
 
 <script>
