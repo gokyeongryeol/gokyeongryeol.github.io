@@ -97,6 +97,11 @@ section[data-view="selected"] .extra{display:none}
 .entry .detail{grid-column:1/-1;color:var(--muted);font-size:14px}
 .entry ul{grid-column:1/-1;margin:6px 0 0;padding-left:20px;color:var(--muted);font-size:14px}
 .entry ul li{margin:2px 0}
+.entry > .org-line{grid-column:1/-1}
+.entry .roles{grid-column:1/-1;margin:6px 0 0 6px;padding-left:16px;border-left:2px solid var(--line)}
+.entry .role{display:grid;grid-template-columns:1fr auto;gap:2px 16px;padding:4px 0 8px;position:relative}
+.entry .role::before{content:"";position:absolute;left:-24px;top:8px;width:10px;height:10px;border-radius:50%;background:var(--bg);border:2px solid var(--faint)}
+.entry .role:first-child::before{background:var(--faint)}
 .medal{display:inline-block;font-size:12px;font-weight:600;color:var(--gold);background:var(--gold-soft);border-radius:6px;padding:1px 7px;margin-right:6px;vertical-align:1px}
 .region{font-size:12px;color:var(--faint);white-space:nowrap}
 footer{border-top:1px solid var(--line);padding:24px 0 40px;color:var(--faint);font-size:13px}
@@ -114,6 +119,7 @@ footer{border-top:1px solid var(--line);padding:24px 0 40px;color:var(--faint);f
   .venue{justify-self:start}
   .entry{grid-template-columns:1fr}
   .entry .when{text-align:left}
+  .entry .role{grid-template-columns:1fr}
 }
 </style>
 <script>
@@ -195,21 +201,35 @@ footer{border-top:1px solid var(--line);padding:24px 0 40px;color:var(--faint);f
   <section id="experience">
     <h2>Experience</h2>
     <div class="entry">
-      <div class="what">Perception Lead · <span class="org">Superb AI</span> <span class="aside">(YC W19)</span></div>
-      <div class="when">Oct 2022 – Present</div>
-      <ul>
-        <li>Lead perception across R&amp;D, productization, and technical sales</li>
-        <li>Develop ZERO, an industry-ready vision foundation model for visual grounding with text and visual prompts</li>
-        <li>Build a self-evolving agent that finds deployment-specific adaptation settings for ZERO</li>
-        <li>Integrate training-free logit adjustment into ZERO for false-positive suppression via negative prompts</li>
-        <li>Engineer a multi-node auto-labeling pipeline for large-scale foundation model training</li>
-        <li>Develop an edge-case image synthesis pipeline guided by a preference-tuned LLM</li>
-        <li>Establish a hard-example mining framework whose selections transfer across training configurations</li>
-        <li>Architect modular fine-tuning assistants for object detection, OCR, and image generation</li>
-      </ul>
+      <div class="what org-line"><span class="org">Superb AI</span> <span class="aside">(YC W19)</span></div>
+      <div class="roles">
+        <div class="role">
+          <div class="what">Perception Lead</div>
+          <div class="when">Jan 2026 – Present</div>
+          <ul>
+            <li>Lead perception across R&amp;D, productization, and technical sales</li>
+            <li>Develop ZERO, an industry-ready vision foundation model for visual grounding with text and visual prompts</li>
+            <li>Build a self-evolving agent that finds deployment-specific adaptation settings for ZERO</li>
+            <li>Integrate training-free logit adjustment into ZERO for false-positive suppression via negative prompts</li>
+            <li>Compress and optimize ZERO for real-time inference through model lightweighting and inference acceleration</li>
+            <li>Extend perception toward embodied AI with a probabilistic model for active object search in object navigation</li>
+          </ul>
+        </div>
+        <div class="role">
+          <div class="what">Machine Learning Engineer</div>
+          <div class="when">Oct 2022 – Dec 2025</div>
+          <ul>
+            <li>Engineered a multi-node auto-labeling pipeline for large-scale foundation model training</li>
+            <li>Developed an edge-case image synthesis pipeline guided by a preference-tuned LLM</li>
+            <li>Established a hard-example mining framework whose selections transfer across training configurations</li>
+            <li>Architected modular fine-tuning assistants for object detection, OCR, and image generation</li>
+          </ul>
+        </div>
+      </div>
     </div>
     <div class="entry">
-      <div class="what">Machine Learning Engineer · <span class="org">Spacewalk</span></div>
+      <div class="what org-line"><span class="org">Spacewalk</span></div>
+      <div class="title">Machine Learning Engineer</div>
       <div class="when">Sep 2021 – Sep 2022</div>
       <ul>
         <li>Developed an offline RL agent for real-world lettuce cultivation that outperformed expert policies</li>
@@ -218,17 +238,10 @@ footer{border-top:1px solid var(--line);padding:24px 0 40px;color:var(--faint);f
       </ul>
     </div>
     <div class="entry">
-      <div class="what">Data Analyst Intern · <span class="org">SK Hynix</span></div>
+      <div class="what org-line"><span class="org">SK Hynix</span></div>
+      <div class="title">Data Analyst Intern</div>
       <div class="when">Jun 2019 – Aug 2019</div>
       <div class="detail">Engineered features to improve an anomaly detector for semiconductor manufacturing</div>
-    </div>
-    <div class="entry">
-      <div class="what">Research Intern · <span class="org">KAIST AAI Lab</span></div>
-      <div class="when">Dec 2018 – Feb 2019</div>
-    </div>
-    <div class="entry">
-      <div class="what">Research Intern · <span class="org">KAIST DAIM Lab</span></div>
-      <div class="when">Jun 2018 – Aug 2018</div>
     </div>
 
   </section>
